@@ -1,4 +1,4 @@
-##Hi, I'm Samsudeen 👋
+Hi, I'm Samsudeen 👋
 
 Aspiring Data Analyst | B.Tech AI & DS Student
 
